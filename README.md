@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Anand Salokiya 👋
 
-<!--
-**Anand6337/Anand6337** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android Developer | Kotlin | Java | MVVM | Android SDK | Retrofit | REST APIs | AWS Certified Developer – Associate
 
-Here are some ideas to get you started:
+I build scalable Android applications with clean architecture, maintainable code, and reliable API integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working as an Associate Software Engineer at Hexaware, I focus on:
+- Android app development using Kotlin, Java, XML, and Android SDK
+- MVVM architecture for modular and scalable apps
+- Retrofit and REST API integration
+- JWT authentication and session management
+- Application support, production support, debugging, and issue resolution
+
+## Tech Stack
+Kotlin • Java • Android SDK • XML • MVVM • Retrofit • REST APIs • Firebase • JWT • Git • Android Studio
+
+## Certification
+AWS Certified Developer – Associate
+
+## Open to
+Remote Android Developer roles | Mobile Application Developer roles | Android Engineer roles
+
+## Connect
+LinkedIn: https://www.linkedin.com/in/asalokiya7455
+Email: salokiyanand7455@gmail.com
