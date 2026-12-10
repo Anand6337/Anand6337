@@ -1,25 +1,32 @@
 # Hi, I'm Anand Salokiya 👋
 
-Android Developer | Kotlin | Java | MVVM | Android SDK | Retrofit | REST APIs | AWS Certified Developer – Associate
+**Software Developer | Java | Spring Boot | Android | Kotlin | REST APIs**
 
-I build scalable Android applications with clean architecture, maintainable code, and reliable API integration.
+I’m a Software Engineer at **Hexaware Technologies**, passionate about building reliable, scalable, and maintainable software. I work across backend and mobile application development, with a focus on clean code, practical problem-solving, and seamless API integrations.
 
-Currently working as an Associate Software Engineer at Hexaware, I focus on:
-- Android app development using Kotlin, Java, XML, and Android SDK
-- MVVM architecture for modular and scalable apps
-- Retrofit and REST API integration
-- JWT authentication and session management
-- Application support, production support, debugging, and issue resolution
+### What I work with
+- **Backend Development:** Java, Spring Boot, REST APIs, JWT Authentication
+- **Mobile Development:** Android SDK, Kotlin, Java, XML, MVVM, Retrofit
+- **Databases:** PostgreSQL, MySQL, Firebase
+- **Tools & Platforms:** Git, GitHub, Android Studio, IntelliJ IDEA
+- **Exploring:** Python, LangChain, Retrieval-Augmented Generation (RAG)
 
-## Tech Stack
-Kotlin • Java • Android SDK • XML • MVVM • Retrofit • REST APIs • Firebase • JWT • Git • Android Studio
+### Technical Skills
+`Java` `Spring Boot` `Kotlin` `Android` `XML` `MVVM` `REST APIs` `Retrofit` `JWT` `PostgreSQL` `MySQL` `Firebase` `Python` `LangChain` `Git` `GitHub`
 
-## Certification
-AWS Certified Developer – Associate
+### Certification
+- **AWS Certified Developer – Associate**
 
-## Open to
-Remote Android Developer roles | Mobile Application Developer roles | Android Engineer roles
+### Current Focus
+- Building backend services and REST APIs with Java and Spring Boot
+- Developing Android applications with Kotlin and Java
+- Strengthening software design, clean architecture, and database skills
+- Exploring LLM applications and RAG-based solutions
 
-## Connect
-LinkedIn: https://www.linkedin.com/in/asalokiya7455
-Email: salokiyanand7455@gmail.com
+### Open to Opportunities
+Software Developer | Java Developer | Spring Boot Developer | Android Developer | Mobile Application Engineer
+
+### Connect with Me
+- **LinkedIn:** [linkedin.com/in/asalokiya7455](https://www.linkedin.com/in/asalokiya7455)
+- **Email:** [salokiyanand7455@gmail.com](mailto:salokiyanand7455@gmail.com)
+- **GitHub:** [github.com/Anand6337](https://github.com/Anand6337)
